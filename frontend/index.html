@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClueCraft – Building understanding one clue at a time</title>
+  <meta name="description" content="ClueCraft is an AI programming tutor that teaches C concepts, gives progressive hints and tests your understanding.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Original ClueCraft logo: lightbulb + puzzle piece + discovery sparks -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="cc-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00D4FF"/><stop offset="1" stop-color="#087BFF"/></linearGradient>
+      <symbol id="cc-logo" viewBox="0 0 48 48">
+        <path d="M24 4a14 14 0 0 0-8 25.5V34a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4.5A14 14 0 0 0 24 4z" fill="url(#cc-g)"/>
+        <rect x="18" y="39" width="12" height="3" rx="1.5" fill="#00D4FF"/><rect x="20" y="43.5" width="8" height="2.5" rx="1.25" fill="#087BFF"/>
+        <path d="M19 14h4a2.5 2.5 0 1 1 5 0h3v5a2.5 2.5 0 1 1 0 5v3H19z" fill="#06142E"/>
+        <path d="M40 8l-3 3M43 17h-4M8 8l3 3" stroke="#00D4FF" stroke-width="2" stroke-linecap="round" fill="none"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="bg-layer" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span><span class="grid-bg"></span></div>
+
+  <header class="nav-wrap"><nav class="nav glass" id="nav" aria-label="Main"></nav></header>
+  <div id="banner"></div>
+  <main id="view" tabindex="-1"></main>
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <a class="brand" href="#/"><svg class="logo"><use href="#cc-logo"/></svg><span>Clue<b>Craft</b></span></a>
+      <p>Building understanding one clue at a time. · Think. Discover. Understand.</p>
+    </div>
+  </footer>
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/learn.js"></script>
+  <script>App.start();</script>
+</body>
+</html>
